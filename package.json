@@ -6,10 +6,13 @@
   "scripts": {
     "build": "tsc",
     "test": "jest",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "clean:build": "rm -rf dist",
+    "clean": "npm run clean:build && rm -rf node_modules && rm -rf package-lock.json",
+    "update-deps": "npm update -dev && npm install"
   },
   "devDependencies": {
-    "@types/jest": "^29.5.0",
+    "@types/jest": "^29.5.14",
     "@types/node": "^20.0.0",
     "jest": "^29.5.0",
     "ts-jest": "^29.1.0",
