@@ -1,18 +1,11 @@
-import { problemToSolve } from './solution';
+import { DoSomeProblem } from './solution';
+import { describe, it, expect } from '@jest/globals'
 
-describe('problemToSolve', () => {
-  it('should solve the problem correctly', () => {
-    // Arrange
-    const parameters = {
-      // Add necessary parameters for the test case
-    };
-
-    // Act
-    const result = problemToSolve(parameters);
+describe('SomeProblem', () => {
+  it('should output expected value', () => {
+    const str = DoSomeProblem('Hello')
 
     // Assert
-    expect(result).toEqual(
-      // Add expected result for the test case
-    );
-  }
+    expect(str).toEqual( 'Hello');
+  })
 });

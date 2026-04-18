@@ -1,4 +1,4 @@
 
-export function problemToSolve(parameters: any): any {
-  
+export function DoSomeProblem(msg: string): string {
+    return msg
 }
